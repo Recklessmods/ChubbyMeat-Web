@@ -1,0 +1,11 @@
+{
+  "name": "ChubbyMeat",
+  "short_name": "ChubbyMeat",
+  "description": "Connect with friends through chat, stories, and events",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#2563eb",
+  "orientation": "portrait"
+}
